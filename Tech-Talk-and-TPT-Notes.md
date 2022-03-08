@@ -1,4 +1,5 @@
 Tech Talk 0
+
 How to make a python menu(see cspcoders society)
 When an error occurs, or "except"ion as we call it, Python will normally stop and generate an error message.
 These exceptions can be handled using the try statement:
@@ -13,13 +14,19 @@ B. Loops and zero based counting
 C. Dictionaries, Lists, Two-dimensional (2D) lists(arrays)
 D. Python Classes
 More...
+
 Tech Talk 5.1-5.2
+
 5.1
+
 UAVs/Drones are used in search & rescue, aerial photography, and for hobbies. However, there are many unintended usages. Also, there are many military usages.
 Dopamine plays a role in how we feel pleasure. Video games and Social media are shown to impact people chemically. However, statistically some people's computer time may be greater than their sleep time. There are positives on games and social media.
 Automated telephone trees were designed to save employers money, but also reduce hold time for customers. Innovations in phone trees, voice recognition, or keypads often enables customers to find answers quickly
+
 5.2
+
 Digital divide
+
 Poorer or rural areas in America and other countries may have less or little access to Technology
 Some countries may have different or restricted access, for instance China and USA may have divide in service allowed in their countries.
 Contributing factors to divide are socioeconomic (money), geographic (location), demographic (education, nationality, religion, and ethnicity)
